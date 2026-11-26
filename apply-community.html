@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Анкета сообщества — АРИО</title>
+<meta name="description" content="Анкета для присоединения к сообществу Ассоциации развития инклюзивного общества.">
+<link rel="icon" type="image/svg+xml" href="logo-globe.svg">
+<meta name="theme-color" content="#13284a">
+<meta property="og:title" content="Анкета сообщества — АРИО"><meta property="og:description" content="Анкета для присоединения к сообществу Ассоциации развития инклюзивного общества."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Golos+Text:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="hdr"><div class="wrap">
+  <a class="brand" href="index.html" aria-label="АРИО — на главную"><img src="logo-globe.svg" alt="" width="46" height="47"><span><span class="brand__name">ARIO</span><span class="brand__sub">Ассоциация развития инклюзивного общества</span></span></a>
+  <nav class="nav" aria-label="Основное меню"><a href="about.html">Об Ассоциации</a><a href="index.html#directions">Направления</a><a href="projects.html">Проекты</a><a href="events.html">Мероприятия</a><a href="results.html">Результаты</a><a href="join.html" aria-current="page">Членство</a></nav>
+  <div class="hdr__tools">
+    <a class="btn btn--primary btn--sm" href="partners.html#become">Стать партнёром <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</div></header>
+<div class="mnav" id="mnav" hidden role="dialog" aria-modal="true" aria-label="Меню">
+  <div class="mnav__top"><a class="brand" href="index.html"><img src="logo-globe.svg" alt="" width="40" height="41"><span class="brand__name">ARIO</span></a><button class="xbtn" id="mnavClose" type="button" aria-label="Закрыть меню"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <a class="mlink" href="about.html">Об Ассоциации</a><a class="mlink" href="index.html#directions">Направления</a><a class="mlink" href="projects.html">Проекты</a><a class="mlink" href="events.html">Мероприятия</a><a class="mlink" href="results.html">Результаты</a><a class="mlink" href="join.html">Членство</a><a class="mlink" href="#contacts">Контакты</a>
+  <a class="btn btn--primary" href="partners.html#become">Стать партнёром <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</div>
+<main id="main">
+<section class="page-hero"><div class="wrap form-page"><nav class="crumbs" aria-label="Навигация"><a href="index.html">Главная</a> / <a href="join.html">Членство</a> / <span>Анкета сообщества</span></nav>
+<div class="prose" style="margin-bottom:28px"><span class="eyebrow">Сообщество АРИО</span><h1 class="h1">Анкета для присоединения <span class="hl">к сообществу</span></h1><p class="muted">Для людей с инвалидностью, родителей, волонтёров, экспертов и всех, кто разделяет ценности инклюзии. Звёздочкой отмечены обязательные поля.</p></div>
+<form class="form" name="community" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" data-form data-title="Анкета для присоединения к сообществу" novalidate>
+<input type="hidden" name="form-name" value="community"><p hidden><label>Не заполняйте: <input name="bot-field"></label></p>
+<fieldset><legend>Личная информация</legend><div class="fgrid fgrid--2">
+<div class="field"><label for="name">Имя и фамилия <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="name" name="name" data-label="Имя и фамилия" placeholder="" required></div>
+<div class="field"><label for="city">Город проживания <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="city" name="city" data-label="Город проживания" placeholder="" required></div>
+<div class="field"><label for="phone">Контактный номер телефона <span class="req" aria-hidden="true">*</span></label><input class="input" type="tel" id="phone" name="phone" data-label="Контактный номер телефона" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required></div>
+<div class="field"><label for="email">Электронная почта <span class="req" aria-hidden="true">*</span></label><input class="input" type="email" id="email" name="email" data-label="Электронная почта" placeholder="" autocomplete="email" required></div>
+</div></fieldset>
+<fieldset><legend>Формат участия</legend>
+<div class="field"><span class="lbl">В каком качестве вы хотите присоединиться к сообществу?</span><span class="hint">Можно выбрать несколько вариантов</span><div class="opts opts--2"><label class="opt"><input type="checkbox" name="role" value="Человек с инвалидностью" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Человек с инвалидностью</label><label class="opt"><input type="checkbox" name="role" value="Родитель или близкий человека с инвалидностью" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Родитель или близкий человека с инвалидностью</label><label class="opt"><input type="checkbox" name="role" value="Волонтёр" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Волонтёр</label><label class="opt"><input type="checkbox" name="role" value="Специалист / эксперт" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Специалист / эксперт</label><label class="opt"><input type="checkbox" name="role" value="Хочу поддерживать социальные проекты" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Хочу поддерживать социальные проекты</label><label class="opt"><input type="checkbox" name="role" value="Просто хочу быть частью сообщества" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Просто хочу быть частью сообщества</label><label class="opt"><input type="checkbox" name="role" value="Другое" data-label="В каком качестве вы хотите присоединиться к сообществу?"> Другое</label></div></div>
+<p class="hint" style="margin-top:-6px">Сведения об инвалидности и семейном положении указывать не обязательно.</p>
+<div class="field"><span class="lbl">Какие направления деятельности вам интересны?</span><span class="hint">Можно выбрать несколько вариантов</span><div class="opts opts--2" data-group-required><label class="opt"><input type="checkbox" name="interests" value="Инклюзивное образование" data-label="Какие направления деятельности вам интересны?"> Инклюзивное образование</label><label class="opt"><input type="checkbox" name="interests" value="Трудовая инклюзия" data-label="Какие направления деятельности вам интересны?"> Трудовая инклюзия</label><label class="opt"><input type="checkbox" name="interests" value="Инклюзивный спорт" data-label="Какие направления деятельности вам интересны?"> Инклюзивный спорт</label><label class="opt"><input type="checkbox" name="interests" value="Поддержка семей" data-label="Какие направления деятельности вам интересны?"> Поддержка семей</label><label class="opt"><input type="checkbox" name="interests" value="Мастер-классы и мероприятия" data-label="Какие направления деятельности вам интересны?"> Мастер-классы и мероприятия</label><label class="opt"><input type="checkbox" name="interests" value="Волонтёрство" data-label="Какие направления деятельности вам интересны?"> Волонтёрство</label><label class="opt"><input type="checkbox" name="interests" value="Исследования и социальные инициативы" data-label="Какие направления деятельности вам интересны?"> Исследования и социальные инициативы</label></div></div>
+<div class="field"><label for="about">Хотели бы вы рассказать о себе или предложить собственную инициативу?</label><textarea class="input" id="about" name="about" data-label="Хотели бы вы рассказать о себе или предложить собственную инициативу?" placeholder=""></textarea></div>
+</fieldset>
+<fieldset><legend>Подтверждение</legend><label class="consent" for="consent-community"><input type="checkbox" id="consent-community" name="consent-community" value="да" required data-gate> <span>Даю согласие на обработку персональных данных и ознакомлен(а) с <a href="privacy.html" target="_blank">Политикой конфиденциальности</a>.</span></label></fieldset>
+<div class="actions"><button class="btn btn--primary" type="submit"><span>Отправить анкету</span> <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span class="secure"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Ваши данные защищены</span></div>
+</form>
+<div class="result result--ok" data-ok hidden tabindex="-1"><h2 class="h3">Спасибо, анкета отправлена!</h2><p>Добро пожаловать в сообщество АРИО! Мы свяжемся с вами и будем присылать приглашения на мероприятия и новости по выбранным направлениям.</p><div class="actions"><a class="btn btn--ghost" href="index.html">На главную</a></div></div>
+<div class="result result--alt" data-alt hidden tabindex="-1"><h2 class="h3">Заявка не ушла автоматически</h2><p>Приём заявок через сайт пока не подключён к базе. Отправьте ту же заявку в WhatsApp — текст уже подготовлен, останется нажать «Отправить».</p><div class="actions"><a class="btn btn--primary" data-wa href="https://wa.me/77057084813" target="_blank" rel="noopener">Отправить в WhatsApp <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Написать на почту</a></div><p class="small muted">Документы можно приложить к письму на inclusivesocietyca@gmail.com.</p></div>
+</div></section>
+</main>
+<section class="sec contacts" id="contacts" aria-labelledby="h-contacts"><div class="wrap">
+  <div class="head"><span class="eyebrow">Контакты</span><h2 class="h2" id="h-contacts">Давайте создавать изменения вместе</h2>
+  <p class="lead">Есть идея, предложение о сотрудничестве или вопросы о деятельности Ассоциации? Свяжитесь с нами — мы открыты к диалогу и новым инициативам.</p></div>
+  <div class="actions"><a class="btn btn--primary" href="https://wa.me/77057084813?text=Здравствуйте!%20Пишу%20с%20сайта%20АРИО." target="_blank" rel="noopener">Написать нам <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Электронная почта <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div>
+  <div class="cgrid">
+    <div class="ct"><span class="ct__k">Телефон</span><span class="ct__v">+7 701 999 0991</span><button class="copy" type="button" data-copy="+7 701 999 0991">Скопировать</button></div>
+    <div class="ct"><span class="ct__k">Email</span><span class="ct__v">inclusivesocietyca@gmail.com</span><button class="copy" type="button" data-copy="inclusivesocietyca@gmail.com">Скопировать</button></div>
+    <div class="ct"><span class="ct__k">WhatsApp</span><span class="ct__v">+7 705 708 4813</span><button class="copy" type="button" data-copy="+7 705 708 4813">Скопировать</button></div>
+    <div class="ct"><span class="ct__k">Instagram</span><a class="ct__v" href="https://www.instagram.com/ario_kz_/" target="_blank" rel="noopener">@ario_kz_</a></div>
+    <div class="ct"><span class="ct__k">Адрес</span><span class="ct__v">Астана, ул. Казыбек би, 9, НП-6</span></div>
+  </div>
+</div></section>
+<footer class="foot"><div class="wrap">
+  <span class="foot__brand"><img src="logo-globe.svg" alt="" width="30" height="31">© 2026 Ассоциация развития инклюзивного общества</span>
+  <nav class="foot__links" aria-label="Подвал"><a href="privacy.html">Политика конфиденциальности</a><a href="join.html">Членство</a><a href="https://www.instagram.com/ario_kz_/" target="_blank" rel="noopener">Instagram</a></nav>
+</div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="site.js" defer></script>
+</body>
+</html>
