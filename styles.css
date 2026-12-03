@@ -1,25 +1,20 @@
-/* АРИО — общий стиль сайта. Светлые фоны, белые карточки, фирменный розовый акцент, один тёмный блок «Контакты». */
+/* АРИО — общий стиль сайта. Светлые фоны, белые карточки, синий акцент. Тема: светлая / тёмная (data-theme на <html>), по умолчанию тёмная. */
 :root{
-  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f6fa; --tint:#fbf1f7; --ink:#13284a; --ink-2:#3a4a66; --ink-3:#5a6780;
-  --line:#13284a1f; --line-2:#13284a3a; --accent:#b02c78; --accent-fill:#b8327f; --on-accent:#ffffff; --accent-hover:#9c256a;
-  --accent-soft:#fbe4f0; --accent-soft-ink:#9c256a; --ok:#0f7a45; --ok-soft:#e6f5ec;
-  --band:#13284a; --band-2:#1b3459; --band-ink:#f5f2ec; --band-ink-2:#c3cbda; --band-accent:#f490c6; --band-line:#ffffff26;
+  --bg:#ffffff; --surface:#ffffff; --surface-2:#f4f6fa; --tint:#f3f5fc; --ink:#13284a; --ink-2:#3a4a66; --ink-3:#5a6780;
+  --line:#13284a1f; --line-2:#13284a3a; --accent:#3a4ba3; --accent-fill:#3d4fa8; --on-accent:#ffffff; --accent-hover:#2e3d8c;
+  --accent-soft:#e8ebf9; --accent-soft-ink:#2e3d8c; --ok:#1f5fa8; --ok-soft:#e8f1fb;
+  --band:#13284a; --band-2:#1b3459; --band-ink:#f5f2ec; --band-ink-2:#c3cbda; --band-accent:#a9b6ff; --band-line:#ffffff26;
   --focus:#13284a; --glass:#ffffffeb; --shadow:0 1px 2px #13284a0d,0 8px 24px -12px #13284a26;
-  --d1:#5350b1; --d2:#4f5daa; --d3:#8bcbe7; --d4:#c8388b; --d5:#d78b73;
+  --d1:#5350b1; --d2:#4f5daa; --d3:#8bcbe7; --d4:#2e3d8c; --d5:#6f8fd6;
   --font-display:"Onest","Golos Text",system-ui,sans-serif; --font-text:"Golos Text","Onest",system-ui,sans-serif;
   --ease:cubic-bezier(.22,1,.36,1); --ease-std:cubic-bezier(.2,0,0,1); --dur:320ms; --dur-fast:180ms;
   --r-card:20px; --r-panel:28px; --r-pill:999px; --header-h:72px; --container:1240px;
 }
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#0c1a30; --surface:#12233f; --surface-2:#0f2038; --tint:#1a2440; --ink:#eef1f6; --ink-2:#c6cedc; --ink-3:#9ba6bb;
-  --line:#eef1f61f; --line-2:#eef1f63d; --accent:#f490c6; --accent-fill:#c23a87; --on-accent:#ffffff; --accent-hover:#a92f74;
-  --accent-soft:#3a1d36; --accent-soft-ink:#f6a9d2; --ok:#6fd39c; --ok-soft:#123528;
-  --band:#081322; --band-2:#0f203a; --band-line:#ffffff1f;
-  --focus:#eef1f6; --glass:#0c1a30e6; --shadow:0 8px 24px -12px #00000080; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#0c1a30; --surface:#12233f; --surface-2:#0f2038; --tint:#1a2440; --ink:#eef1f6; --ink-2:#c6cedc; --ink-3:#9ba6bb;
-  --line:#eef1f61f; --line-2:#eef1f63d; --accent:#f490c6; --accent-fill:#c23a87; --on-accent:#ffffff; --accent-hover:#a92f74;
-  --accent-soft:#3a1d36; --accent-soft-ink:#f6a9d2; --ok:#6fd39c; --ok-soft:#123528;
+  --d1:#8f8cf0; --d2:#7d8ee0; --d4:#a9b6ff;
+  --bg:#0c1a30; --surface:#12233f; --surface-2:#0f2038; --tint:#16264a; --ink:#eef1f6; --ink-2:#c6cedc; --ink-3:#9ba6bb;
+  --line:#eef1f61f; --line-2:#eef1f63d; --accent:#a9b6ff; --accent-fill:#4a5cc2; --on-accent:#ffffff; --accent-hover:#3d4fa8;
+  --accent-soft:#1f2c5a; --accent-soft-ink:#c3ccff; --ok:#9cc3ff; --ok-soft:#14284a;
   --band:#081322; --band-2:#0f203a; --band-line:#ffffff1f;
   --focus:#eef1f6; --glass:#0c1a30e6; --shadow:0 8px 24px -12px #00000080; color-scheme:dark}
 
@@ -107,6 +102,7 @@ svg.i{width:1.2em;height:1.2em;flex:0 0 auto;fill:none;stroke:currentColor;strok
 .dots-mark{display:inline-flex;gap:3px}.dots-mark i{width:6px;height:6px;border-radius:50%;display:block}
 .dots-mark i:nth-child(1){background:var(--d1)}.dots-mark i:nth-child(2){background:var(--d3)}.dots-mark i:nth-child(3){background:var(--d4)}.dots-mark i:nth-child(4){background:var(--d5)}
 .hero h1{margin-top:18px;font-size:clamp(36px,5.2vw,70px);line-height:1.03;letter-spacing:-.035em}
+html[lang="kk"] .hero h1{font-size:clamp(32px,4vw,54px)}
 .hero__lead{margin-top:20px;display:grid;gap:12px;max-width:56ch}
 .hero__lead p:first-child{font-size:clamp(18px,1.6vw,21px);color:var(--ink)}
 .hero__actions{margin-top:30px}
@@ -354,3 +350,23 @@ textarea.input{min-height:120px;resize:vertical}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
   .js [data-r]:not(.is-in){translate:none}
 }
+
+/* language switch */
+.lang{display:inline-flex;padding:3px;border:1px solid var(--line-2);border-radius:var(--r-pill);background:var(--surface)}
+.lang a{display:inline-flex;align-items:center;min-height:32px;padding:0 10px;border-radius:var(--r-pill);font:600 12px/1 var(--font-text);letter-spacing:.04em;color:var(--ink-3);text-decoration:none}
+.lang a:hover{color:var(--ink)}
+.lang a[aria-current="true"]{background:var(--accent-fill);color:var(--on-accent)}
+.mnav .lang{align-self:flex-start;margin-bottom:8px}
+@media(max-width:520px){.hdr .lang{display:none}}
+
+:root[data-theme="dark"] .tag--demo{background:#3a2f0f;color:#ffd98a;border-color:#6b5520}
+.theme-btn{display:inline-grid;place-items:center;width:40px;height:40px;flex:none;border:1px solid var(--line-2);border-radius:50%;background:var(--surface);color:var(--ink);cursor:pointer;transition:background var(--dur-fast) var(--ease-std),color var(--dur-fast) var(--ease-std)}
+.theme-btn:hover{background:var(--accent-soft);color:var(--accent-soft-ink)}
+.theme-btn:focus-visible{outline:2px solid var(--focus);outline-offset:2px}
+.theme-btn svg{width:18px;height:18px}
+.theme-btn .i-sun{display:none}
+:root[data-theme="dark"] .theme-btn .i-sun{display:block}
+:root[data-theme="dark"] .theme-btn .i-moon{display:none}
+html{transition:background-color var(--dur) var(--ease-std)}
+.mnav__row{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.mnav__row .lang{margin-bottom:0}

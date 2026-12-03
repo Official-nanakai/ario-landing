@@ -1,83 +1,87 @@
 <!doctype html>
-<html lang="ru">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Анкета для вступления — АРИО</title>
-<meta name="description" content="Анкета для вступления юридических лиц и ИП в Ассоциацию развития инклюзивного общества.">
-<link rel="icon" type="image/svg+xml" href="logo-globe.svg">
-<meta name="theme-color" content="#13284a">
-<meta property="og:title" content="Анкета для вступления — АРИО"><meta property="og:description" content="Анкета для вступления юридических лиц и ИП в Ассоциацию развития инклюзивного общества."><meta property="og:type" content="website"><meta property="og:locale" content="ru_RU">
+<title>Membership application — ARIO</title>
+<meta name="description" content="Membership application for legal entities and sole proprietors to the Association for the Development of an Inclusive Society.">
+<link rel="icon" type="image/svg+xml" href="../logo-globe.svg">
+<meta name="theme-color" content="#0c1a30">
+<meta property="og:title" content="Membership application — ARIO"><meta property="og:description" content="Membership application for legal entities and sole proprietors to the Association for the Development of an Inclusive Society."><meta property="og:type" content="website"><meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="kk" href="../kk/apply-member.html"><link rel="alternate" hreflang="ru" href="../apply-member.html"><link rel="alternate" hreflang="en" href="apply-member.html">
+<script>(function(){var t='dark';try{var s=localStorage.getItem('ario-theme');if(s==='light'||s==='dark')t=s}catch(e){}document.documentElement.setAttribute('data-theme',t)})()</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Golos+Text:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="../styles.css">
 </head>
 <body>
-<a class="skip" href="#main">Перейти к содержимому</a>
+<a class="skip" href="#main">Skip to content</a>
 <header class="hdr"><div class="wrap">
-  <a class="brand" href="index.html" aria-label="АРИО — на главную"><img src="logo-globe.svg" alt="" width="46" height="47"><span><span class="brand__name">ARIO</span><span class="brand__sub">Ассоциация развития инклюзивного общества</span></span></a>
-  <nav class="nav" aria-label="Основное меню"><a href="about.html">Об Ассоциации</a><a href="index.html#directions">Направления</a><a href="projects.html">Проекты</a><a href="events.html">Мероприятия</a><a href="results.html">Результаты</a><a href="join.html" aria-current="page">Членство</a></nav>
+  <a class="brand" href="index.html" aria-label="ARIO — home"><img src="../logo-globe.svg" alt="" width="46" height="47"><span><span class="brand__name">ARIO</span><span class="brand__sub">Association for the Development of an Inclusive Society</span></span></a>
+  <nav class="nav" aria-label="Main menu"><a href="about.html">About us</a><a href="index.html#directions">Areas of work</a><a href="projects.html">Projects</a><a href="events.html">Events</a><a href="results.html">Results</a><a href="join.html" aria-current="page">Membership</a></nav>
   <div class="hdr__tools">
-    <a class="btn btn--primary btn--sm" href="partners.html#become">Стать партнёром <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mnav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    <nav class="lang" aria-label="Language / Тіл / Язык"><a href="../kk/apply-member.html" hreflang="kk" lang="kk" title="Қазақша">KZ</a><a href="../apply-member.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="apply-member.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></nav>
+    <button class="theme-btn" type="button" data-theme-toggle aria-label="Light / dark theme" title="Light / dark theme" aria-pressed="true"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button>
+    <a class="btn btn--primary btn--sm" href="partners.html#become">Become a partner <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </div></header>
-<div class="mnav" id="mnav" hidden role="dialog" aria-modal="true" aria-label="Меню">
-  <div class="mnav__top"><a class="brand" href="index.html"><img src="logo-globe.svg" alt="" width="40" height="41"><span class="brand__name">ARIO</span></a><button class="xbtn" id="mnavClose" type="button" aria-label="Закрыть меню"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-  <a class="mlink" href="about.html">Об Ассоциации</a><a class="mlink" href="index.html#directions">Направления</a><a class="mlink" href="projects.html">Проекты</a><a class="mlink" href="events.html">Мероприятия</a><a class="mlink" href="results.html">Результаты</a><a class="mlink" href="join.html">Членство</a><a class="mlink" href="#contacts">Контакты</a>
-  <a class="btn btn--primary" href="partners.html#become">Стать партнёром <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<div class="mnav" id="mnav" hidden role="dialog" aria-modal="true" aria-label="Menu">
+  <div class="mnav__top"><a class="brand" href="index.html"><img src="../logo-globe.svg" alt="" width="40" height="41"><span class="brand__name">ARIO</span></a><button class="xbtn" id="mnavClose" type="button" aria-label="Close menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="mnav__row"><nav class="lang" aria-label="Language / Тіл / Язык"><a href="../kk/apply-member.html" hreflang="kk" lang="kk" title="Қазақша">KZ</a><a href="../apply-member.html" hreflang="ru" lang="ru" title="Русский">RU</a><a href="apply-member.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a></nav><button class="theme-btn" type="button" data-theme-toggle aria-label="Light / dark theme" title="Light / dark theme" aria-pressed="true"><svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg></button></div><a class="mlink" href="about.html">About us</a><a class="mlink" href="index.html#directions">Areas of work</a><a class="mlink" href="projects.html">Projects</a><a class="mlink" href="events.html">Events</a><a class="mlink" href="results.html">Results</a><a class="mlink" href="join.html">Membership</a><a class="mlink" href="#contacts">Contacts</a>
+  <a class="btn btn--primary" href="partners.html#become">Become a partner <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
 </div>
 <main id="main">
-<section class="page-hero"><div class="wrap form-page"><nav class="crumbs" aria-label="Навигация"><a href="index.html">Главная</a> / <a href="join.html">Членство</a> / <span>Анкета для вступления</span></nav>
-<div class="prose" style="margin-bottom:28px"><span class="eyebrow">Для юридических лиц и ИП</span><h1 class="h1">Анкета для вступления <span class="hl">в Ассоциацию</span></h1><p class="muted">Звёздочкой отмечены обязательные поля. <a href="membership.html">Условия вступления</a></p></div>
-<form class="form" name="membership" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" data-form data-title="Анкета для вступления в Ассоциацию" novalidate>
-<input type="hidden" name="form-name" value="membership"><p hidden><label>Не заполняйте: <input name="bot-field"></label></p>
-<fieldset><legend>Информация об организации</legend>
-<div class="field"><span class="lbl">Форма регистрации <span class="req" aria-hidden="true">*</span></span><div class="opts opts--2">
-<label class="opt"><input type="radio" name="regform" value="Юридическое лицо" data-label="Форма регистрации" required> Юридическое лицо</label>
-<label class="opt"><input type="radio" name="regform" value="Индивидуальный предприниматель" data-label="Форма регистрации"> Индивидуальный предприниматель</label></div></div>
+<section class="page-hero"><div class="wrap form-page"><nav class="crumbs" aria-label="Breadcrumbs"><a href="index.html">Home</a> / <a href="join.html">Membership</a> / <span>Membership application</span></nav>
+<div class="prose" style="margin-bottom:28px"><span class="eyebrow">For legal entities and sole proprietors</span><h1 class="h1">Application to <span class="hl">join the Association</span></h1><p class="muted">Required fields are marked with an asterisk. <a href="membership.html">Membership terms</a></p></div>
+<form class="form" name="membership" method="POST" data-netlify="true" netlify-honeypot="bot-field" enctype="multipart/form-data" data-form data-title="Application to join the Association" novalidate>
+<input type="hidden" name="form-name" value="membership"><p hidden><label>Leave empty: <input name="bot-field"></label></p>
+<fieldset><legend>Organisation details</legend>
+<div class="field"><span class="lbl">Registration type <span class="req" aria-hidden="true">*</span></span><div class="opts opts--2">
+<label class="opt"><input type="radio" name="regform" value="Legal entity" data-label="Registration type" required> Legal entity</label>
+<label class="opt"><input type="radio" name="regform" value="Sole proprietor" data-label="Registration type"> Sole proprietor</label></div></div>
 <div class="fgrid fgrid--2">
-<div class="field" style="grid-column:1/-1"><label for="orgname">Полное наименование организации или ИП <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="orgname" name="orgname" data-label="Полное наименование организации или ИП" placeholder="" required></div>
-<div class="field"><label for="bin">БИН / ИИН <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="bin" name="bin" data-label="БИН / ИИН" placeholder="12 цифр" required inputmode="numeric" maxlength="12"></div>
-<div class="field"><label for="city">Город <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="city" name="city" data-label="Город" placeholder="" required></div>
-<div class="field"><label for="sphere">Сфера деятельности <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="sphere" name="sphere" data-label="Сфера деятельности" placeholder="" required></div>
-<div class="field"><label for="site">Сайт или Instagram организации</label><input class="input" type="text" id="site" name="site" data-label="Сайт или Instagram организации" placeholder=""></div>
+<div class="field" style="grid-column:1/-1"><label for="orgname">Full name of the organisation or sole proprietor <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="orgname" name="orgname" data-label="Full name of the organisation or sole proprietor" placeholder="" required></div>
+<div class="field"><label for="bin">BIN / IIN <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="bin" name="bin" data-label="BIN / IIN" placeholder="12 digits" required inputmode="numeric" maxlength="12"></div>
+<div class="field"><label for="city">City <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="city" name="city" data-label="City" placeholder="" required></div>
+<div class="field"><label for="sphere">Field of activity <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="sphere" name="sphere" data-label="Field of activity" placeholder="" required></div>
+<div class="field"><label for="site">Organisation website or Instagram</label><input class="input" type="text" id="site" name="site" data-label="Organisation website or Instagram" placeholder=""></div>
 </div></fieldset>
-<fieldset><legend>Контактные данные</legend><div class="fgrid fgrid--2">
-<div class="field" style="grid-column:1/-1"><label for="head">ФИО руководителя или уполномоченного представителя <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="head" name="head" data-label="ФИО руководителя или уполномоченного представителя" placeholder="" required></div>
-<div class="field"><label for="phone">Контактный номер телефона <span class="req" aria-hidden="true">*</span></label><input class="input" type="tel" id="phone" name="phone" data-label="Контактный номер телефона" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required></div>
-<div class="field"><label for="email">Электронная почта <span class="req" aria-hidden="true">*</span></label><input class="input" type="email" id="email" name="email" data-label="Электронная почта" placeholder="" autocomplete="email" required></div>
-<div class="field" style="grid-column:1/-1"><label for="why">Почему вы хотите вступить в Ассоциацию?</label><textarea class="input" id="why" name="why" data-label="Почему вы хотите вступить в Ассоциацию?" placeholder=""></textarea></div>
+<fieldset><legend>Contact details</legend><div class="fgrid fgrid--2">
+<div class="field" style="grid-column:1/-1"><label for="head">Full name of the head or authorised representative <span class="req" aria-hidden="true">*</span></label><input class="input" type="text" id="head" name="head" data-label="Full name of the head or authorised representative" placeholder="" required></div>
+<div class="field"><label for="phone">Contact phone number <span class="req" aria-hidden="true">*</span></label><input class="input" type="tel" id="phone" name="phone" data-label="Contact phone number" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required></div>
+<div class="field"><label for="email">Email <span class="req" aria-hidden="true">*</span></label><input class="input" type="email" id="email" name="email" data-label="Email" placeholder="" autocomplete="email" required></div>
+<div class="field" style="grid-column:1/-1"><label for="why">Why do you want to join the Association?</label><textarea class="input" id="why" name="why" data-label="Why do you want to join the Association?" placeholder=""></textarea></div>
 </div></fieldset>
-<fieldset><legend>Необходимые документы</legend>
-<p class="small muted">Форматы PDF, JPG, PNG, до 10 МБ каждый. Бланк заявления можно запросить в Дирекции Ассоциации: <a href="mailto:inclusivesocietyca@gmail.com">inclusivesocietyca@gmail.com</a>.</p>
-<div class="file"><label for="doc1" class="lbl">Учредительные или регистрационные документы <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc1" name="doc1" accept=".pdf,.jpg,.jpeg,.png" multiple required></div>
-<div class="file"><label for="doc2" class="lbl">Подписанное заявление о вступлении <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc2" name="doc2" accept=".pdf,.jpg,.jpeg,.png" required></div>
-<div class="file"><label for="doc3" class="lbl">Справка об отсутствии налоговой задолженности <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc3" name="doc3" accept=".pdf,.jpg,.jpeg,.png" required></div>
+<fieldset><legend>Required documents</legend>
+<p class="small muted">PDF, JPG or PNG, up to 10 MB each. You can request the application form from the Association’s Directorate: <a href="mailto:inclusivesocietyca@gmail.com">inclusivesocietyca@gmail.com</a>.</p>
+<div class="file"><label for="doc1" class="lbl">Founding or registration documents <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc1" name="doc1" accept=".pdf,.jpg,.jpeg,.png" multiple required></div>
+<div class="file"><label for="doc2" class="lbl">Signed membership application letter <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc2" name="doc2" accept=".pdf,.jpg,.jpeg,.png" required></div>
+<div class="file"><label for="doc3" class="lbl">Certificate of no tax debt <span class="req" aria-hidden="true">*</span></label><input type="file" id="doc3" name="doc3" accept=".pdf,.jpg,.jpeg,.png" required></div>
 </fieldset>
-<fieldset><legend>Подтверждение</legend>
-<label class="consent" for="truth"><input type="checkbox" id="truth" name="truth" value="да" required data-gate> <span>Подтверждаю достоверность предоставленных сведений.</span></label>
-<label class="consent" for="consent-member"><input type="checkbox" id="consent-member" name="consent-member" value="да" required data-gate> <span>Даю согласие на обработку персональных данных и ознакомлен(а) с <a href="privacy.html" target="_blank">Политикой конфиденциальности</a>.</span></label></fieldset>
-<div class="actions"><button class="btn btn--primary" type="submit"><span>Отправить заявку</span> <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span class="secure"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Ваши данные защищены</span></div>
+<fieldset><legend>Confirmation</legend>
+<label class="consent" for="truth"><input type="checkbox" id="truth" name="truth" value="yes" required data-gate> <span>I confirm that the information provided is accurate.</span></label>
+<label class="consent" for="consent-member"><input type="checkbox" id="consent-member" name="consent-member" value="yes" required data-gate> <span>I consent to the processing of my personal data and have read the <a href="privacy.html" target="_blank">Privacy Policy</a>.</span></label></fieldset>
+<div class="actions"><button class="btn btn--primary" type="submit"><span>Send application</span> <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button><span class="secure"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Your data is protected</span></div>
 </form>
-<div class="result result--ok" data-ok hidden tabindex="-1"><h2 class="h3">Ваша заявка успешно отправлена!</h2><p>После проверки документов мы свяжемся с вами для информирования о дальнейших этапах вступления.</p><div class="actions"><a class="btn btn--ghost" href="index.html">На главную</a></div></div>
-<div class="result result--alt" data-alt hidden tabindex="-1"><h2 class="h3">Заявка не ушла автоматически</h2><p>Приём заявок через сайт пока не подключён к базе. Отправьте ту же заявку в WhatsApp — текст уже подготовлен, останется нажать «Отправить».</p><div class="actions"><a class="btn btn--primary" data-wa href="https://wa.me/77057084813" target="_blank" rel="noopener">Отправить в WhatsApp <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Написать на почту</a></div><p class="small muted">Документы можно приложить к письму на inclusivesocietyca@gmail.com.</p></div>
+<div class="result result--ok" data-ok hidden tabindex="-1"><h2 class="h3">Your application has been sent!</h2><p>Once we have checked the documents, we will contact you about the next steps.</p><div class="actions"><a class="btn btn--ghost" href="index.html">Back to home</a></div></div>
+<div class="result result--alt" data-alt hidden tabindex="-1"><h2 class="h3">The application was not sent automatically</h2><p>The website is not yet connected to an application database. Send the same application via WhatsApp: the text is ready, you only need to press “Send”.</p><div class="actions"><a class="btn btn--primary" data-wa href="https://wa.me/77057084813" target="_blank" rel="noopener">Send via WhatsApp <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Send an email</a></div><p class="small muted">You can attach documents to an email to inclusivesocietyca@gmail.com.</p></div>
 </div></section>
 </main>
 <section class="sec contacts" id="contacts" aria-labelledby="h-contacts"><div class="wrap">
-  <div class="head"><span class="eyebrow">Контакты</span><h2 class="h2" id="h-contacts">Давайте создавать изменения вместе</h2>
-  <p class="lead">Есть идея, предложение о сотрудничестве или вопросы о деятельности Ассоциации? Свяжитесь с нами — мы открыты к диалогу и новым инициативам.</p></div>
-  <div class="actions"><a class="btn btn--primary" href="https://wa.me/77057084813?text=Здравствуйте!%20Пишу%20с%20сайта%20АРИО." target="_blank" rel="noopener">Написать нам <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Электронная почта <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div>
+  <div class="head"><span class="eyebrow">Contacts</span><h2 class="h2" id="h-contacts">Let’s create change together</h2>
+  <p class="lead">Have an idea, a partnership proposal or questions about the Association’s work? Get in touch. We are open to dialogue and new initiatives.</p></div>
+  <div class="actions"><a class="btn btn--primary" href="https://wa.me/77057084813?text=Hello%21%20I%20am%20writing%20from%20the%20ARIO%20website." target="_blank" rel="noopener">Message us <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost" href="mailto:inclusivesocietyca@gmail.com">Email <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></a></div>
   <div class="cgrid">
-    <div class="ct"><span class="ct__k">Телефон</span><span class="ct__v">+7 701 999 0991</span><button class="copy" type="button" data-copy="+7 701 999 0991">Скопировать</button></div>
-    <div class="ct"><span class="ct__k">Email</span><span class="ct__v">inclusivesocietyca@gmail.com</span><button class="copy" type="button" data-copy="inclusivesocietyca@gmail.com">Скопировать</button></div>
-    <div class="ct"><span class="ct__k">WhatsApp</span><span class="ct__v">+7 705 708 4813</span><button class="copy" type="button" data-copy="+7 705 708 4813">Скопировать</button></div>
+    <div class="ct"><span class="ct__k">Phone</span><span class="ct__v">+7 701 999 0991</span><button class="copy" type="button" data-copy="+7 701 999 0991">Copy</button></div>
+    <div class="ct"><span class="ct__k">Email</span><span class="ct__v">inclusivesocietyca@gmail.com</span><button class="copy" type="button" data-copy="inclusivesocietyca@gmail.com">Copy</button></div>
+    <div class="ct"><span class="ct__k">WhatsApp</span><span class="ct__v">+7 705 708 4813</span><button class="copy" type="button" data-copy="+7 705 708 4813">Copy</button></div>
     <div class="ct"><span class="ct__k">Instagram</span><a class="ct__v" href="https://www.instagram.com/ario_kz_/" target="_blank" rel="noopener">@ario_kz_</a></div>
-    <div class="ct"><span class="ct__k">Адрес</span><span class="ct__v">Астана, ул. Казыбек би, 9, НП-6</span></div>
+    <div class="ct"><span class="ct__k">Address</span><span class="ct__v">9 Kazybek Bi St, NP-6, Astana</span></div>
   </div>
 </div></section>
 <footer class="foot"><div class="wrap">
-  <span class="foot__brand"><img src="logo-globe.svg" alt="" width="30" height="31">© 2026 Ассоциация развития инклюзивного общества</span>
-  <nav class="foot__links" aria-label="Подвал"><a href="privacy.html">Политика конфиденциальности</a><a href="join.html">Членство</a><a href="https://www.instagram.com/ario_kz_/" target="_blank" rel="noopener">Instagram</a></nav>
+  <span class="foot__brand"><img src="../logo-globe.svg" alt="" width="30" height="31">© 2026 Association for the Development of an Inclusive Society</span>
+  <nav class="foot__links" aria-label="Footer"><a href="privacy.html">Privacy policy</a><a href="join.html">Membership</a><a href="https://www.instagram.com/ario_kz_/" target="_blank" rel="noopener">Instagram</a></nav>
 </div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
